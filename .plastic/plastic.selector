@@ -1,0 +1,4 @@
+repository "adada/pingpong@14568554484746@cloud"
+  path "/"
+    br "/main"
+    co "/main"
